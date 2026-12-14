@@ -1,6 +1,6 @@
 # fdroidclient-apk-next
 
-:us: **English (US)** ｜ :cn: [简体中文](README.zh-CN.md) ｜ :fr: [Français](README.fr-FR.md) ｜ :es: [Español](README.es-ES.md) ｜ :jp: [日本語](README.ja-JP.md) ｜ :ru: [Русский](README.ru-RU.md) ｜ :kr: [한국어](README.ko-KR.md)
+:us: **English (US)** | [:cn: 简体中文](README.zh-CN.md) | [:fr: Français](README.fr-FR.md) | [:es: Español](README.es-ES.md) | [:jp: 日本語](README.ja-JP.md) | [:ru: Русский](README.ru-RU.md) | [:kr: 한국어](README.ko-KR.md)
 
 F-Droid stopped publishing client APKs on GitHub. This repo keeps the door open.
 
