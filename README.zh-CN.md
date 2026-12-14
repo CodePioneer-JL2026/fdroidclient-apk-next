@@ -1,6 +1,6 @@
 # fdroidclient-apk-next
 
-🇺🇸 [English (US)](README.en-US.md) ｜ 🇨🇳 **简体中文**
+[:us: English (US)](README.en-US.md) | :cn: **简体中文** | [:fr: Français](README.fr-FR.md) | [:es: Español](README.es-ES.md) | [:jp: 日本語](README.ja-JP.md) | [:ru: Русский](README.ru-RU.md) | [:kr: 한국어](README.ko-KR.md)
 
 F-Droid 已经停止在 GitHub 发布客户端 APK。这个仓库，就是为了把这道门继续留着。
 
@@ -43,7 +43,7 @@ sha256sum -c F-Droid_*.apk.sha256.txt
 | 证明什么 | 下载的文件完整没坏 | 这个包真的是 F-Droid 发的 | 官方发布链条未被篡改 |
 | 会不会变 | **每个版本都变** | **永远不变**（至 2037） | **指纹不变**（至 2037，续期同一把） |
 | 怎么验 | `sha256sum -c`，或肉眼比 | `keytool -printcert -jarfile` | `gpg --verify`（需 `.asc` 文件） |
-| 日常重要度 | 常用 | ⭐ **最核心，装包必看** | 进阶，电脑端按需 |
+| 日常重要度 | 常用 | :star: **最核心，装包必看** | 进阶，电脑端按需 |
 
 要认的**安卓证书指纹**，**永远**是这一个（装包、升级全靠它）：
 
